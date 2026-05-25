@@ -1,0 +1,31 @@
+# LISTA DE TAREFAS — SITE ODONTOLÓGICO
+
+!!Alta Prioridade!!
+
+*Portar a aplicação para um modelo totalmente online*
+
+
+
+PENDÊNCIAS
+
+## AUTENTICAÇÃO
+
+[ ] Implementar alteração de senha
+[ ] Implementar duas novas categorias de usuários: Doutor e paciente 
+[ ] Criptografar senhas
+
+## BANCO DE DADOS
+
+[ ] Criar tabela de pacientes
+[ ] Criar tabela de consultas
+
+## BUGFIXES
+[ ] Consertar o erro de exibição na tela de consultas
+
+
+
+
+
+
+
+
